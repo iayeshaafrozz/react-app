@@ -4,5 +4,5 @@ import App from './App'
 
 test('shows the heading', () => {
   render(<App />)
-  expect(screen.getByText('Ayesha CI/CD Demo v2')).toBeTruthy()
+  expect(screen.getByText('Ayesha CI/CD Demo v3')).toBeTruthy()
 })
